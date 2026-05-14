@@ -1,0 +1,15 @@
+[
+  {
+    "entity_id": "ent_dac285ab79",
+    "name": "Nature Foundation Models\n\nNature Foundation Models",
+    "entity_type": "concept",
+    "aliases": [],
+    "related_claims": [
+      "claim_c0dd300b4b",
+      "claim_09df9a7d8c"
+    ],
+    "related_sources": [
+      "src_bdbac88c33"
+    ]
+  }
+]

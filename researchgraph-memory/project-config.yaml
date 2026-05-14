@@ -1,0 +1,9 @@
+memory_version: "1"
+project_name: "ResearchGraph OS Demo"
+default_audience: "researchers and operators"
+number_labels:
+  observed: "Directly measured by the system"
+  estimated: "Calculated using assumptions"
+  benchmarked: "Taken from external benchmark or source"
+  assumed: "User-provided or model-assumed"
+  unknown: "Found but source quality unclear"

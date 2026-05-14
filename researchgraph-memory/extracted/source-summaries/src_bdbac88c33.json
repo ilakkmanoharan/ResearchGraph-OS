@@ -1,0 +1,15 @@
+{
+  "source_id": "src_bdbac88c33",
+  "title": "Demo NFM",
+  "source_type": "note",
+  "author": "Unknown",
+  "url": null,
+  "file_path": "sources/notes/demo-nfm_src_bdbac88c33.md",
+  "date_published": "unknown",
+  "date_ingested": "2026-05-14",
+  "summary": "# Nature Foundation Models  Nature Foundation Models can integrate biology and environmental systems into a unified modeling layer. This is a second long sentence for claim extraction testing purposes.",
+  "reliability_score": 0.6,
+  "source_label": "assumed",
+  "content_hash": "f6a726725e36efefd81a3b1085b4a3846f94f74e7467060aeb05d2757baaa174",
+  "raw_text_excerpt": "# Nature Foundation Models\n\nNature Foundation Models can integrate biology and environmental systems into a unified modeling layer. This is a second long sentence for claim extraction testing purposes."
+}

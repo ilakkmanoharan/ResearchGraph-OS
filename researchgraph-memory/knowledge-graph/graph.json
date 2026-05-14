@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "updated_at": "2026-05-14T12:52:12.639725+00:00",
+  "entity_ids": [
+    "ent_dac285ab79"
+  ],
+  "claim_ids": [
+    "claim_c0dd300b4b",
+    "claim_09df9a7d8c"
+  ],
+  "relationship_ids": [],
+  "contradiction_ids": []
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "claim_id": "claim_c0dd300b4b",
+    "claim_text": "# Nature Foundation Models Nature Foundation Models can integrate biology and environmental systems into a unified modeling layer.",
+    "source_id": "src_bdbac88c33",
+    "citation": "sources/notes/demo-nfm_src_bdbac88c33.md",
+    "claim_type": "conceptual",
+    "proof_tier": "weak",
+    "number_label": null,
+    "confidence": 0.45,
+    "status": "active"
+  },
+  {
+    "claim_id": "claim_09df9a7d8c",
+    "claim_text": "This is a second long sentence for claim extraction testing purposes.",
+    "source_id": "src_bdbac88c33",
+    "citation": "sources/notes/demo-nfm_src_bdbac88c33.md",
+    "claim_type": "conceptual",
+    "proof_tier": "weak",
+    "number_label": null,
+    "confidence": 0.45,
+    "status": "active"
+  }
+]
